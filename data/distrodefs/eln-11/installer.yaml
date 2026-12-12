@@ -313,6 +313,8 @@ image_types:
     package_sets:
       installer:
         - *anaconda_installer_pkgset
+        - include:
+          - fedora-release-identity-eln
     blueprint:
       supported_options:
         - "distro"
